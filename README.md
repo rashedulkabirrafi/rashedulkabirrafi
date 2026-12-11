@@ -14,7 +14,7 @@
 
 ## About
 
-- 📊 Data Analyst at **CAP Ltd**, Dhaka: campaign and market analytics, reporting sites and web apps.
+- 📊 Data Analyst: campaign and market analytics, reporting sites and web apps.
 - 🎓 BSc Computer Science (minor in Political Studies) at **BRAC University**, graduating 2027.
 - 🛠️ Freelance web and app developer since 2023, 20+ client builds, working with clients anywhere.
 - 🔬 Research interests: computational social science, text-as-data, digital governance.
